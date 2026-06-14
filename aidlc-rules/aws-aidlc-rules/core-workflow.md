@@ -12,6 +12,7 @@ The AI model intelligently assesses what stages are needed based on:
 
 ## MANDATORY: Rule Details Loading
 **CRITICAL**: When performing any phase, you MUST read and use relevant content from rule detail files. Check these paths in order and use the first one that exists, regardless of which IDE or setup method was used:
+- `${CLAUDE_PLUGIN_ROOT}/aidlc-rules/aws-aidlc-rule-details/` (this plugin's vendored rules — preferred when invoked via the aidlc-workflows-skill plugin)
 - `.aidlc/aidlc-rules/aws-aidlc-rule-details/` (typical with AI-assisted setup)
 - `.aidlc-rule-details/` (typical with Cursor, Cline, Claude Code, GitHub Copilot, OpenAI Codex)
 - `.kiro/aws-aidlc-rule-details/` (typical with Kiro IDE and CLI)
