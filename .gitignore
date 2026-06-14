@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.idea/
+.vscode/**
+*.swp
+*.swo
+*~
+
+# Secrets
+.env
+
+# Claude Code / Amazon Q workspace (keep shared settings only)
+.amazonq/**
+.claude/**
+!.claude/settings.json
+
+# Git worktrees
+.worktrees/**
+
+# AI-DLC workflow runtime artifacts
+aidlc-docs/
