@@ -1,0 +1,5 @@
+{
+  "name": "aidlc-workflows-skill",
+  "version": "0.1.0",
+  "description": "Packages awslabs/aidlc-workflows so the AI-DLC adaptive workflow can be invoked explicitly via /aidlc-workflows-skill:using without overwriting the consumer's CLAUDE.md."
+}
